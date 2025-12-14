@@ -1,0 +1,128 @@
+/* ---------- GLOBAL ---------- */
+
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f7f3ed; 
+    color: #3b2f2f;
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    max-width: 220px;
+    margin: 1em 0;
+}
+
+/* ---------- COMMON WRAPPER ---------- */
+
+.content-wrap {
+    width: 85%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* ---------- HEADER ---------- */
+
+#hd1 {
+    background: linear-gradient(to right, #3e4e50, #5f7464);
+    color: #ffffff;
+    padding: 3em 1.5em;
+}
+
+#hd1 h1 {
+    letter-spacing: 2px;
+    margin-bottom: 0.5em;
+}
+
+#hd1 p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* ---------- BOOK SECTION ---------- */
+
+.books {
+    padding: 3em 0;
+}
+
+.books .content-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+}
+
+.book {
+    background: #ffffff;
+    width: 280px;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.book h3 {
+    color: #4a5d4f;
+    margin-bottom: 0.5em;
+}
+
+.book-text {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn {
+    display: inline-block;
+    margin-top: 2em;
+    padding: 0.8em 2em;
+    background: #5f7464;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #3e4e50;
+}
+
+/* ---------- AVAILABILITY ---------- */
+
+.availability {
+    background: #ece6dc;
+    padding: 2.5em 0;
+}
+
+.availability h2 {
+    color: #3e4e50;
+    margin-bottom: 0.5em;
+}
+
+.availability p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* ---------- CONTACT ---------- */
+
+.contact {
+    background: #3e4e50;
+    color: #ffffff;
+    padding: 2em 0;
+}
+
+.contact p {
+    margin-top: 0.5em;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    background: #2f3a3c;
+    color: #ffffff;
+    line-height: 50px;
+}
